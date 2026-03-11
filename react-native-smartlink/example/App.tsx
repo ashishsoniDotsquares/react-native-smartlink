@@ -42,6 +42,7 @@ export default function App() {
         setInitialLink(link);
       }
     });
+    console.log('Initial link:', initialLink);
 
     // Listen for deep links when app is already open
     const unsubscribe = listenLink((data) => {
