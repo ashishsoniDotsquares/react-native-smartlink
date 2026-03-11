@@ -1,0 +1,43 @@
+{
+  "name": "react-native-smartlink",
+  "version": "1.0.0",
+  "description": "Lightweight native deep linking SDK for React Native and Expo apps",
+  "main": "lib/index.js",
+  "types": "lib/index.d.ts",
+  "react-native": "lib/index.js",
+  "files": [
+    "lib",
+    "cli"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "prepare": "npm run build"
+  },
+  "keywords": [
+    "react-native",
+    "deep-linking",
+    "deeplink",
+    "universal-links",
+    "smartlink"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-org/react-native-smartlink.git"
+  },
+  "author": "",
+  "license": "MIT",
+  "peerDependencies": {
+    "react-native": ">=0.60.0"
+  },
+  "devDependencies": {
+    "@types/react-native": "^0.72.0",
+    "react-native": "*",
+    "typescript": "^5.0.0"
+  },
+  "bin": {
+    "react-native-smartlink": "cli/init.js"
+  },
+  "engines": {
+    "node": ">=14"
+  }
+}

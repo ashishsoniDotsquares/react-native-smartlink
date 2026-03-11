@@ -1,0 +1,7 @@
+src/
+example/
+*.ts
+!*.d.ts
+tsconfig*.json
+.gitignore
+smartlink.config.json
